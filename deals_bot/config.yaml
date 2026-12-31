@@ -1,5 +1,5 @@
 name: Deals Bot
-version: "0.1.3"
+version: "0.2.0"
 slug: deals_bot
 description: מפרסם מוצרי עליאקספרס עם קישורי שותפים בטלגרם, בוואטסאפ ובדף פייסבוק
 url: https://github.com/orenasher/ha-deals-bot
@@ -15,7 +15,8 @@ options:
   telegram_channel: ""
   anthropic_api_key: ""
   anthropic_model: claude-sonnet-5-5
-  disclosure: "🔗 קישור שותפים: רכישה דרכו מזכה אותי בעמלה קטנה, בלי עלות נוספת לכם."
+  disclosure: ""
+  footer: "📢 הצטרפו לערוץ הוואטסאפ שלנו: https://whatsapp.com/channel/0029VaLzt1m77qVO7DFHaY2M\n💬 קהילת הוואטסאפ: https://chat.whatsapp.com/CeHGsakbDbu6c12ygPSpp5\n👥 קבוצת הפייסבוק: https://www.facebook.com/share/g/1DbzBW7MWB/\n👍 דף הפייסבוק: https://www.facebook.com/share/18DkzAx47R/\n✈️ טלגרם: https://t.me/homekitisrael\n📸 אינסטגרם: https://www.instagram.com/homekitisrael\n🎵 טיקטוק: https://www.tiktok.com/@homekitisrael"
   whatsapp_enabled: true
   whatsapp_delay_seconds: 5
   facebook_page_id: ""
@@ -31,6 +32,7 @@ schema:
   anthropic_api_key: password?
   anthropic_model: str
   disclosure: str?
+  footer: str?
   whatsapp_enabled: bool
   whatsapp_delay_seconds: int(1,60)
   facebook_page_id: str?

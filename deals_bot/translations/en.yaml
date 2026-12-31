@@ -14,8 +14,11 @@ configuration:
   anthropic_model:
     name: AI model
     description: Claude model that writes the posts.
+  footer:
+    name: Community links at the end of every post
+    description: The community's WhatsApp, Facebook, Telegram, Instagram and TikTok links. Type \n for a new line.
   disclosure:
-    name: Affiliate disclosure
+    name: Extra line at the end of the post (optional)
     description: Added at the end of every post.
   whatsapp_enabled:
     name: WhatsApp
