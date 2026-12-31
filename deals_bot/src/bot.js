@@ -282,7 +282,7 @@ export class Bot {
 
   finalText(draft) {
     const body = draft.post.split(LINK_PLACEHOLDER).join(draft.link);
-    return [body, this.cfg.disclosure, this.cfg.footer].filter(Boolean).join("\n\n");
+    return [body, this.cfg.disclosure, this.cfg.footer, this.cfg.partners].filter(Boolean).join("\n\n");
   }
 
   saveDraft(draft) {
@@ -326,9 +326,9 @@ export class Bot {
     if (draft.published) return this.tg.sendMessage(chat, "הפוסט הזה כבר פורסם.");
     // Keep the affiliate link: if the edited text lost it, put the link line back.
     let post = text;
-    for (const extra of [this.cfg.footer, this.cfg.disclosure]) if (extra) post = post.split(extra).join("").trim();
+    for (const extra of [this.cfg.partners, this.cfg.footer, this.cfg.disclosure]) if (extra) post = post.split(extra).join("").trim();
     if (post.includes(draft.link)) post = post.split(draft.link).join(LINK_PLACEHOLDER);
-    if (!post.includes(LINK_PLACEHOLDER)) post += `\n\n👉 לרכישה: ${LINK_PLACEHOLDER}`;
+    if (!post.includes(LINK_PLACEHOLDER)) post += `\n\n🔵קישור לרכישה: ${LINK_PLACEHOLDER}`;
     draft.post = post;
     draft.aiWarnings = [];
     draft.warnings = [];

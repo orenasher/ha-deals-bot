@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0
+
+### What's new
+- Posts now follow the community's own format: 🟣 title, 🔴 requirements, ⭐ highlight, 🟢 features and supported platforms, 🔵 purchase link, 🟤 partner groups.
+- Products that support Apple Home automatically get the home hub note with the link to the guide. Thread products ask for a hub that supports Thread.
+- A platform is listed only when the product material or your notes say it is supported.
+- The partner groups list can be edited in the add-on settings ("partners").
+
+### מה חדש
+- הפוסטים נכתבים עכשיו במבנה הקבוע של הקהילה: 🟣 כותרת, 🔴 דרישות, ⭐ היתרון הבולט, 🟢 תכונות ופלטפורמות נתמכות, 🔵 קישור לרכישה, 🟤 שיתופי פעולה.
+- מוצר שתומך ב-Apple Home מקבל אוטומטית את ההסבר על רכזת Apple עם הקישור למדריך. במוצרי Thread כתוב שצריך רכזת שתומכת ב-Thread.
+- פלטפורמה מופיעה רק אם התמיכה בה כתובה בנתוני המוצר או בהערות שלך.
+- אפשר לערוך את רשימת שיתופי הפעולה בהגדרות התוסף ("partners").
+
 ## 0.2.0
 
 ### What's new

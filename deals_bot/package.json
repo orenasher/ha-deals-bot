@@ -1,6 +1,6 @@
 {
   "name": "ha-deals-bot",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Home Assistant add-on: posts AliExpress affiliate deals to Telegram, WhatsApp and a Facebook Page",
   "type": "module",

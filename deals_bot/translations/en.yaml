@@ -20,6 +20,9 @@ configuration:
   disclosure:
     name: Extra line at the end of the post (optional)
     description: Added at the end of every post.
+  partners:
+    name: Partner groups at the end of every post
+    description: The list of groups shown after the community links. Write \n for a new line. Empty = no list.
   whatsapp_enabled:
     name: WhatsApp
     description: Post to WhatsApp groups through a separate, linked number.
